@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    width: 100%;
+    padding: 30px 32px 30px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #D9D9D9;
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+ul {
+    display: flex;
+    gap: 20px;
+    font-weight: 400;
+}
+
+li {
+    list-style: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    flex: 1;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    width: 100%;
+    padding: 30px 32px 30px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #D9D9D9;
+    font-family: "Inter", sans-serif;
+    margin-top: 10px;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+#logo {
+    width: 124px;
+    height: 39px;
+}
+
+#search-bar {
+    width: 52.941vw;
+    height: 56px;
+    font-family: "Roboto", sans-serif;
+    background-color: #F2F2F7;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1em;
+}
+
+#search {
+    border: none;
+    background-color: transparent;
+    margin-left: 48px;
+    height: 100%;
+    width: 100%;
+}
+
+#search:focus {
+    outline: none;
+}
+
+#img-search {
+    width: 18px;
+    float: right;
+    margin-right: 18px;
+}
+
+#cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    font-family: "DM Sans", sans-serif;
+    flex: 2;
+    min-height: 100%;
+}
+
+#top-card {
+    padding: 13px 13px 0 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#pagination {
+    font-family: "Inter", sans-serif;
+    display: flex;
+    gap: 25px;
+}
+
+#pages :is(button, select) {
+    margin-left: 21px;
+}
+
+.card {
+    width: 203px;
+    height: 285px;
+    border-radius: 8px;
+    background-color: #F0F3FF;
+    font-size: 700;
+}
+
+.img-pagination {
+    width: 1em;
+    margin: 0 10px 0 10px;
+}
+
+.actual-page {
+    background-color: #2C2C2C;
+    border-radius: 8px;
+    color: white;
+    padding: 8px 12px 8px 12px;
+}
+
